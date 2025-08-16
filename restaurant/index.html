@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مطعم متولي — نموذج</title>
+  <meta name="description" content="صفحة هبوط بسيطة لمطعم — قائمة وحجز سريع." />
+  <style>
+  :root {
+    --bg: #f6f7fb;
+    --text: #1f2937;
+    --primary: #2563eb;
+    --dark: #0f172a;
+    --card: #ffffff;
+    --muted: #6b7280;
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font-family: "Tahoma", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; line-height:1.7; }
+  header { background: linear-gradient(135deg, var(--dark), var(--primary)); color:#fff; padding:48px 20px 64px; text-align:center; }
+  .avatar { width:140px; height:140px; border-radius:50%; object-fit:cover; border:4px solid rgba(255,255,255,.7); box-shadow:0 10px 30px rgba(0,0,0,.2); margin-top:16px; }
+  h1 { margin:10px 0 8px; font-size:28px; }
+  .subtitle { margin:0; opacity:.9; }
+  .container { max-width: 980px; margin: -40px auto 60px; padding: 0 16px; }
+  .card { background:var(--card); border-radius:var(--radius); padding:24px; box-shadow: 0 8px 30px rgba(15,23,42,.08); margin-bottom:16px; }
+  .card h2 { margin-top:0; font-size:20px; color:var(--dark); }
+  ul { padding:0 18px; }
+  .grid { display:grid; gap:16px; }
+  @media (min-width: 768px) {
+    .grid-2 { grid-template-columns: 1fr 1fr; }
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+  }
+  .pill { display:inline-block; padding:8px 12px; border-radius:999px; background:#eef2ff; color:#3730a3; margin:6px 6px 0 0; font-size:14px; }
+  .btn { display:inline-block; padding:10px 16px; border-radius:10px; text-decoration:none; font-weight:600; background:#fff; color:var(--dark); border:1px solid rgba(255,255,255,.6); }
+  .btn-primary { background:#ffffff; color:var(--dark); border-color:transparent; }
+  .actions { margin-top:16px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap; }
+  footer { text-align:center; color:var(--muted); padding:32px 16px 56px; }
+  .muted { color:var(--muted); }
+  .project { padding:16px; border:1px solid #e5e7eb; border-radius:12px; background:#fff; }
+
+    .hero { text-align:center; padding:24px; }
+    .menu-item { padding:16px; border:1px solid #e5e7eb; border-radius:12px; background:#fff; }
+    .price { font-weight:700; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>مطعم متولي</h1>
+    <p class="subtitle">أكل شرقي بطابع عصري</p>
+    <div class="actions">
+      <a class="btn" href="../">العودة للصفحة الرئيسية</a>
+      <a class="btn btn-primary" href="#booking">احجز طاولة</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card hero">
+      <h2>قائمة مختارة</h2>
+      <div class="grid grid-3">
+        <div class="menu-item">
+          <strong>كفتة مشوية</strong>
+          <p class="muted">تتبيلة خاصة + سلطة</p>
+          <div class="price">120 EGP</div>
+        </div>
+        <div class="menu-item">
+          <strong>فراخ جريل</strong>
+          <p class="muted">أعشاب متوسطية</p>
+          <div class="price">150 EGP</div>
+        </div>
+        <div class="menu-item">
+          <strong>مكرونة بولونيز</strong>
+          <p class="muted">لحم مفروم وصوص طماطم</p>
+          <div class="price">95 EGP</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="card">
+      <h2>الحجز السريع</h2>
+      <p class="muted">أرسل لنا على الإيميل وسنؤكد خلال دقائق:</p>
+      <p><a class="btn btn-primary" href="mailto:bassamshaheen83@gmail.com?subject=حجز%20مطعم%20متولي&body=الاسم:%0Aالتاريخ:%0Aعدد%20الأشخاص:%0Aرقم%20الموبايل:">احجز عبر الإيميل</a></p>
+    </section>
+
+    <section class="card">
+      <h2>العنوان</h2>
+      <p class="muted">شارع المثال ١٢٣، القاهرة — (ضع عنوانًا حقيقيًا عند الحاجة)</p>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="y"></span> — نموذج مطعم
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

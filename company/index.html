@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shaheen Solutions — شركة صغيرة</title>
+  <meta name="description" content="صفحة تعريف لشركة صغيرة — نبذة، خدمات، تواصل." />
+  <style>
+  :root {
+    --bg: #f6f7fb;
+    --text: #1f2937;
+    --primary: #2563eb;
+    --dark: #0f172a;
+    --card: #ffffff;
+    --muted: #6b7280;
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font-family: "Tahoma", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; line-height:1.7; }
+  header { background: linear-gradient(135deg, var(--dark), var(--primary)); color:#fff; padding:48px 20px 64px; text-align:center; }
+  .avatar { width:140px; height:140px; border-radius:50%; object-fit:cover; border:4px solid rgba(255,255,255,.7); box-shadow:0 10px 30px rgba(0,0,0,.2); margin-top:16px; }
+  h1 { margin:10px 0 8px; font-size:28px; }
+  .subtitle { margin:0; opacity:.9; }
+  .container { max-width: 980px; margin: -40px auto 60px; padding: 0 16px; }
+  .card { background:var(--card); border-radius:var(--radius); padding:24px; box-shadow: 0 8px 30px rgba(15,23,42,.08); margin-bottom:16px; }
+  .card h2 { margin-top:0; font-size:20px; color:var(--dark); }
+  ul { padding:0 18px; }
+  .grid { display:grid; gap:16px; }
+  @media (min-width: 768px) {
+    .grid-2 { grid-template-columns: 1fr 1fr; }
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+  }
+  .pill { display:inline-block; padding:8px 12px; border-radius:999px; background:#eef2ff; color:#3730a3; margin:6px 6px 0 0; font-size:14px; }
+  .btn { display:inline-block; padding:10px 16px; border-radius:10px; text-decoration:none; font-weight:600; background:#fff; color:var(--dark); border:1px solid rgba(255,255,255,.6); }
+  .btn-primary { background:#ffffff; color:var(--dark); border-color:transparent; }
+  .actions { margin-top:16px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap; }
+  footer { text-align:center; color:var(--muted); padding:32px 16px 56px; }
+  .muted { color:var(--muted); }
+  .project { padding:16px; border:1px solid #e5e7eb; border-radius:12px; background:#fff; }
+
+    .service { padding:16px; border:1px solid #e5e7eb; border-radius:12px; background:#fff; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Shaheen Solutions</h1>
+    <p class="subtitle">مواقع بسيطة — نتائج سريعة</p>
+    <div class="actions">
+      <a class="btn" href="../">العودة للصفحة الرئيسية</a>
+      <a class="btn btn-primary" href="#contact">اطلب عرض سعر</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>من نحن</h2>
+      <p>
+        شركة صغيرة بقيادة بسام شاهين، متخصصة في تصميم صفحات هبوط
+        ومواقع تعريفية خفيفة وسريعة لأصحاب المشاريع الصغيرة.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>الخدمات</h2>
+      <div class="grid grid-3">
+        <div class="service">
+          <strong>صفحة هبوط</strong>
+          <p class="muted">تعريف + دعوة لاتخاذ إجراء</p>
+        </div>
+        <div class="service">
+          <strong>موقع تعريفي</strong>
+          <p class="muted">الصفحة الرئيسية + الخدمات + تواصل</p>
+        </div>
+        <div class="service">
+          <strong>تطوير وتحسين</strong>
+          <p class="muted">تعديلات على قوالب جاهزة</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>تواصل</h2>
+      <p>أرسل متطلباتك على: <a href="mailto:bassamshaheen83@gmail.com">bassamshaheen83@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="y"></span> — Shaheen Solutions
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
